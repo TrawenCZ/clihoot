@@ -1,0 +1,176 @@
+{
+  "title": "MY FIRST QUIZ",
+  "questions": [
+    {
+      "question": "What is the capital of France?",
+      "answers": [
+        [
+          "Paris",
+          true
+        ],
+        [
+          "London",
+          false
+        ],
+        [
+          "Berlin",
+          false
+        ],
+        [
+          "Madrid",
+          false
+        ]
+      ],
+      "time_to_answer": 10,
+      "multi_select_mode": false
+    },
+    {
+      "question": "What is NOT the capital of Italy?",
+      "answers": [
+        [
+          "Moscow",
+          true
+        ],
+        [
+          "London",
+          true
+        ],
+        [
+          "Rome",
+          false
+        ],
+        [
+          "Prague",
+          true
+        ]
+      ],
+      "time_to_answer": 10,
+      "multi_select_mode": true
+    },
+    {
+      "question": "Is the sky blue?",
+      "correct_answer": true,
+      "time_to_answer": 10
+    },
+    {
+      "question": "When was the first Linux distribution created?",
+      "answers": [
+        [
+          "1991",
+          true
+        ],
+        [
+          "1992",
+          false
+        ],
+        [
+          "1993",
+          false
+        ],
+        [
+          "1994",
+          false
+        ]
+      ],
+      "time_to_answer": 10,
+      "multi_select_mode": false
+    },
+    {
+      "question": "What is the capital of Germany?",
+      "answers": [
+        [
+          "Moscow",
+          false
+        ],
+        [
+          "London",
+          false
+        ],
+        [
+          "Prague",
+          false
+        ],
+        [
+          "Berlin",
+          true
+        ]
+      ],
+      "time_to_answer": 10,
+      "multi_select_mode": false
+    },
+    {
+      "question": "Is it true that the Earth is flat?",
+      "correct_answer": false,
+      "time_to_answer": 40
+    },
+    {
+      "question": "Which programming language is the best?",
+      "answers": [
+        [
+          "Python",
+          true
+        ],
+        [
+          "Java",
+          false
+        ],
+        [
+          "C++",
+          false
+        ],
+        [
+          "Rust",
+          true
+        ]
+      ],
+      "time_to_answer": 10,
+      "multi_select_mode": false
+    },
+    {
+      "question": "How many muscles are in the quadriceps?",
+      "answers": [
+        [
+          "1",
+          false
+        ],
+        [
+          "2",
+          false
+        ],
+        [
+          "3",
+          false
+        ],
+        [
+          "4",
+          true
+        ]
+      ],
+      "time_to_answer": 10,
+      "multi_select_mode": false
+    },
+    {
+      "question": "What is the difference between a chemical reaction and a nuclear reaction?",
+      "answers": [
+        [
+          "Chemical reactions rearrange atoms.",
+          true
+        ],
+        [
+          "Chemical reactions change the nucleus.",
+          false
+        ],
+        [
+          "Chemical reactions involve bond breaking.",
+          false
+        ],
+        [
+          "Chemical reactions convert elements.",
+          false
+        ]
+      ],
+      "time_to_answer": 100,
+      "multi_select_mode": false
+    }
+  ]
+}

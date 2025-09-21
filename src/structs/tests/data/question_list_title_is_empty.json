@@ -1,0 +1,28 @@
+{
+    "title": "",
+    "questions": [
+        {
+            "question": "What is the capital of France?",
+            "answers": [
+                [
+                    "Bratislava",
+                    false
+                ],
+                [
+                    "Paris",
+                    true
+                ],
+                [
+                    "London",
+                    false
+                ],
+                [
+                    "Prague",
+                    false
+                ]
+            ],
+            "time_to_answer": 10,
+            "multi_select_mode": false
+        }
+    ]
+}

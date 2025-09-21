@@ -1,0 +1,11 @@
+{
+  "question": "What is the capital of France?",
+  "answers": [
+    [
+      "Paris",
+      true
+    ]
+  ],
+  "time_to_answer": 10,
+  "multi_select_mode": false
+}

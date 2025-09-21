@@ -1,0 +1,23 @@
+{
+  "question": "Which city is the capital of France?",
+  "answers": [
+    [
+      "Paris",
+      true
+    ],
+    [
+      "SUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSUSU",
+      false
+    ],
+    [
+      "Berlin",
+      false
+    ],
+    [
+      "Madrid",
+      false
+    ]
+  ],
+  "time_to_answer": 10,
+  "multi_select_mode": false
+}
